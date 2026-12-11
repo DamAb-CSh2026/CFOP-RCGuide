@@ -26,8 +26,16 @@ Min SDK: API 24 (Android 7.0)
 
 Target SDK: API 34 (Android 14)
 
-<img width="320" height="650" alt="Главное меню" src="https://github.com/user-attachments/assets/8edc028d-9731-47a5-a89e-6cee8bb06fc1" />
-<img width="320" height="652" alt="Вкладка F2L" src="https://github.com/user-attachments/assets/26ef4182-f8e3-4d61-bb41-8eb44ac25826" />
-<img width="320" height="647" alt="Таймер" src="https://github.com/user-attachments/assets/c947664a-9f93-4983-b2d5-cc22d8b7db90" />
+## Скриншоты
 
+| Главное меню | Cross | F2L |
+| :---: | :---: | :---: |
+| ![Главное меню](screenshots/main.png) | ![Cross](screenshots/cross.png) | ![F2L](screenshots/f2l.png) |
 
+| OLL | PLL | Notation |
+| :---: | :---: | :---: |
+| ![OLL](screenshots/oll.png) | ![PLL](screenshots/pll.png) | ![Notation](screenshots/notation.png) |
+
+| О программе | Таймер |
+| :---: | :---: |
+| ![О программе](screenshots/about.png) | ![Таймер](screenshots/timer.png) |
